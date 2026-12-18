@@ -138,6 +138,7 @@ class TorchOnnx(Exporter, metaclass=TorchOnnxMeta):
             model_fn,
             inputs,
             export_obj,
+            dynamo=False,
             input_names=[x.name for x in self.config.input],
             output_names=[x.name for x in self.config.output],
             dynamic_axes=dynamic_axes or None,
